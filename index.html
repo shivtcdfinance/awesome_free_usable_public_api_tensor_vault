@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Usable 1,851 APIs — Tensor Vault</title>
+<meta name="description" content="Search 1,851 free public APIs across 44 categories in milliseconds. Tensor Vault format — no JSON parsing, no 70K token loads. Built for humans AND AI agents.">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #0d1117; color: #c9d1d9; line-height: 1.6; }
+.container { max-width: 800px; margin: 0 auto; padding: 2rem; }
+.header { text-align: center; padding: 4rem 0 2rem; }
+.header h1 { font-size: 2.5rem; color: #58a6ff; margin-bottom: 0.5rem; }
+.header p { font-size: 1.2rem; color: #8b949e; }
+.stats { display: flex; justify-content: center; gap: 2rem; margin: 2rem 0; }
+.stat { text-align: center; }
+.stat .num { font-size: 2.5rem; font-weight: bold; color: #58a6ff; }
+.stat .label { font-size: 0.9rem; color: #8b949e; }
+.cmd-box { background: #161b22; border: 1px solid #30363d; border-radius: 6px; padding: 1.5rem; margin: 2rem 0; }
+.cmd-box code { color: #7ee787; font-size: 1rem; }
+.section { margin: 3rem 0; }
+.section h2 { color: #58a6ff; margin-bottom: 1rem; }
+.comparison { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1.5rem 0; }
+.card { background: #161b22; border: 1px solid #30363d; border-radius: 6px; padding: 1.5rem; }
+.card h3 { color: #58a6ff; margin-bottom: 0.5rem; }
+.card ul { list-style: none; }
+.card li { padding: 0.25rem 0; color: #8b949e; }
+.card li::before { content: "→ "; color: #58a6ff; }
+.cta { text-align: center; margin: 3rem 0; }
+.btn { display: inline-block; background: #238636; color: white; padding: 0.75rem 2rem; border-radius: 6px; text-decoration: none; font-size: 1.1rem; margin: 0 0.5rem; }
+.btn:hover { background: #2ea043; }
+.footer { text-align: center; color: #8b949e; font-size: 0.85rem; margin-top: 4rem; padding-top: 2rem; border-top: 1px solid #30363d; }
+.footer a { color: #58a6ff; text-decoration: none; }
+</style>
+</head>
+<body>
+<div class="container">
+<div class="header">
+<h1>1,851 Free APIs — Tensor Vault</h1>
+<p>Search free public APIs in milliseconds. No JSON. No token waste. Built for humans AND AI agents.</p>
+</div>
+
+<div class="stats">
+<div class="stat"><div class="num">1,851</div><div class="label">Free APIs</div></div>
+<div class="stat"><div class="num">44</div><div class="label">Categories</div></div>
+<div class="stat"><div class="num">0.02s</div><div class="label">Search Time</div></div>
+<div class="stat"><div class="num">35×</div><div class="label">Fewer Tokens</div></div>
+</div>
+
+<div class="cmd-box">
+<code>$ git clone https://github.com/shivtcdfinance/free-usable-public-api-tensor-vault.git</code><br>
+<code>$ cat tensors/Weather.env # 40 weather APIs. Done.</code>
+</div>
+
+<div class="section">
+<h2>JSON vs Tensor Vault</h2>
+<div class="comparison">
+<div class="card">
+<h3>❌ Old Way (JSON)</h3>
+<ul>
+<li>1.5 MB single file</li>
+<li>Parse all 1,851 before searching</li>
+<li>~70,000 tokens per AI query</li>
+<li>~2 seconds to search</li>
+<li>Rebuild entire file on update</li>
+</ul>
+</div>
+<div class="card">
+<h3>✅ Tensor Vault</h3>
+<ul>
+<li>50 KB per category</li>
+<li>Grep one file. Done.</li>
+<li>~2,000 tokens per AI query</li>
+<li>0.02 seconds to search</li>
+<li>Edit one file on update</li>
+</ul>
+</div>
+</div>
+</div>
+
+<div class="section">
+<h2>For AI Agents</h2>
+<div class="cmd-box">
+<code># Claude, GPT, Hermes — load only the category you need</code><br>
+<code>weather_apis = open("tensors/Weather.env").read() # 2K tokens</code><br>
+<code># vs JSON: json.load(open("api_canon.min.json")) # 70K tokens</code>
+</div>
+</div>
+
+<div class="cta">
+<a href="https://github.com/shivtcdfinance/free-usable-public-api-tensor-vault" class="btn">View on GitHub</a>
+<a href="https://github.com/shivtcdfinance/public-api-access-ai-compatible" class="btn" style="background:#30363d;">Compare with JSON Repo</a>
+</div>
+
+<div class="footer">
+Part of the <a href="https://github.com/shivtcdfinance">shivtcdfinance</a> ecosystem · Built with Tensor Vault architecture · <a href="https://github.com/shivtcdfinance/free-usable-public-api-tensor-vault/blob/main/INDEX.md">Full Index →</a>
+</div>
+</div>
+</body>
+</html>
