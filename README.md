@@ -3,7 +3,7 @@
 **Search 1,851 free public APIs in milliseconds. No JSON parsing. No 70K token loads. Just grep the category you need.**
 
 > 🧠 Built for humans AND AI agents. Clone → grep → go.  
-> 🔗 [Live demo →](https://shivtcdfinance.github.io/free-usable-public-api-tensor-vault/)  
+
 > 📦 [Original JSON repo →](https://github.com/shivtcdfinance/public-api-access-ai-compatible) — compare formats
 
 ---
