@@ -71,7 +71,7 @@ python3 scripts/tensor-search.py --list-categories
 | Weather | 40 | Forecast, climate, alerts |
 | Photography | 35 | Images, camera, filters |
 | Music | 34 | Audio, Spotify, lyrics |
-| AI | 31 | ML, NLP, translation |
+| AI | 32 | ML, NLP, translation |
 | Email | 30 | SMTP, Mailgun, verification |
 | Health | 28 | Medical, fitness, nutrition |
 | News | 27 | Headlines, RSS, media |
